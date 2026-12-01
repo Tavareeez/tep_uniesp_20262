@@ -21,7 +21,27 @@ MATRICULA = "2026211510470"  # preencha com sua matrícula
 # ---------------------------------------------------------------------------
 
 resposta_1 = """
-Escreva sua resposta aqui, substituindo este texto.
+O `for` percorre uma sequência (lista, string, range...) e repete o bloco
+uma vez para cada item. Ele é indicado quando eu já sei sobre o que vou
+repetir ou quantas vezes, por exemplo, passar por todos os nomes de uma lista.
+
+    frutas = ["maçã", "banana", "uva"]
+    for fruta in frutas:
+        print(fruta)
+
+O `while` repete o bloco enquanto uma condição for verdadeira. Ele é
+indicado quando não sei de antemão quantas repetições serão necessárias,
+por exemplo, pedir uma senha até o usuário acertar ou contar até atingir
+um limite.
+
+    contador = 1
+    while contador <= 3:
+        print(contador)
+        contador += 1   # sem isso o laço nunca termina
+
+Resumindo: for = repetir para cada item; while = repetir enquanto a
+condição for verdadeira (e preciso cuidar para ela virar falsa em algum
+momento, senão vira laço infinito).
 """
 
 
@@ -49,8 +69,21 @@ Escreva sua resposta aqui, substituindo este texto.
 # ---------------------------------------------------------------------------
 
 def contar_palavras(texto):
-    # Escreva sua solução aqui, substituindo a linha abaixo.
-    pass
+    contagem = {}
+
+    # deixa tudo minúsculo e troca a pontuação por espaço
+    texto = texto.lower()
+    for sinal in ".,;!?":
+        texto = texto.replace(sinal, " ")
+
+    # split() sem argumento já ignora espaços repetidos
+    for palavra in texto.split():
+        if palavra in contagem:
+            contagem[palavra] += 1
+        else:
+            contagem[palavra] = 1
+
+    return contagem
 
 
 # ---------------------------------------------------------------------------

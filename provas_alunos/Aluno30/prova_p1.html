@@ -43,7 +43,29 @@
 
   <!-- INÍCIO DA RESPOSTA 1 -->
   <div class="resposta">
-    <p>Escreva sua resposta aqui, substituindo este texto.</p>
+    <p>
+      Pull Request é uma solicitação que eu abro no GitHub dizendo: "fiz estas mudanças na minha branch,
+      revisem e, se estiver tudo certo, juntem com a <code>main</code>". Nele aparecem os commits, os arquivos
+      alterados e um espaço para a equipe comentar e aprovar.
+    </p>
+    <p>
+      Como a <code>main</code> está protegida, o GitHub não deixa ninguém dar push direto nela. Então o PR serve
+      como uma "porta de entrada" controlada: o código passa por revisão de outro colega, os testes podem rodar
+      antes, e só depois da aprovação a mudança entra. Isso evita que alguém quebre o projeto de todo mundo e
+      deixa registrado quem mudou o quê.
+    </p>
+    <p>Passo a passo que eu faria:</p>
+    <ul>
+      <li><code>git clone &lt;url-do-repositorio&gt;</code> (só na primeira vez) e depois <code>git pull</code> para pegar a versão mais nova da <code>main</code>;</li>
+      <li><code>git switch -c feature/ajuste-pagina</code> para criar e entrar numa branch nova;</li>
+      <li>faço as mudanças no código;</li>
+      <li><code>git add arquivo-alterado</code> para preparar o que vai no commit;</li>
+      <li><code>git commit -m "Ajusta a página inicial"</code> para salvar a alteração no histórico;</li>
+      <li><code>git push origin feature/ajuste-pagina</code> para mandar a branch para o GitHub;</li>
+      <li>no GitHub, vou em <em>Pull requests &gt; New pull request</em>, escolho <code>main</code> como destino e a minha branch como origem, descrevo o que mudei e crio o PR;</li>
+      <li>um colega revisa; se ele pedir correção, eu altero, faço outro commit e push na mesma branch e o PR atualiza;</li>
+      <li>depois de aprovado, é feito o <em>Merge</em> e a alteração entra na <code>main</code>. Por fim dou <code>git switch main</code> e <code>git pull</code> para ficar atualizado.</li>
+    </ul>
   </div>
   <!-- FIM DA RESPOSTA 1 -->
 
@@ -63,7 +85,35 @@
 
   <!-- INÍCIO DA RESPOSTA 2 -->
   <div class="resposta">
-    <p>Escreva seu código HTML aqui, substituindo este texto.</p>
+    <h1>Pedro Henrique Tavares Diniz</h1>
+    <p>Olá! Sou aluno da UNIESP e estou começando na área de programação. Curto entender como as coisas funcionam por trás das telas.</p>
+
+    <ul>
+      <li>Jogos</li>
+      <li>Música</li>
+      <li>Esportes</li>
+    </ul>
+
+    <table>
+      <tr>
+        <th>Disciplina</th>
+        <th>Semestre</th>
+      </tr>
+      <tr>
+        <td>Tópicos Essenciais para Programação</td>
+        <td>2026.2</td>
+      </tr>
+      <tr>
+        <td>Lógica de Programação</td>
+        <td>2026.2</td>
+      </tr>
+      <tr>
+        <td>Matemática Discreta</td>
+        <td>2026.2</td>
+      </tr>
+    </table>
+
+    <a href="https://github.com/Tavareeez" target="_blank">Acesse meu GitHub</a>
   </div>
   <!-- FIM DA RESPOSTA 2 -->
 
