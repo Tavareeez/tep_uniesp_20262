@@ -8,8 +8,8 @@ INSTRUÇÕES
 - Ao terminar, salve como  prova_p1_SEUNOME.py  e envie o arquivo.
 """
 
-NOME = "__________________________"       # preencha com seu nome completo
-MATRICULA = "__________________________"  # preencha com sua matrícula
+NOME = "Pedro Henrique Tavares Diniz"       # preencha com seu nome completo
+MATRICULA = "2026211510470"  # preencha com sua matrícula
 
 
 # ---------------------------------------------------------------------------
